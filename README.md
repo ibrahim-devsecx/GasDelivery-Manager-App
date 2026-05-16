@@ -19,8 +19,8 @@ The app allows the manager or employee to receive gas refill requests from users
 - Show customer name, phone number, gender, date, and time
 - Contact customers directly through WhatsApp
 - Update order status:
-    - Pending
-    - Delivered
+  - Pending
+  - Delivered
 - View all submitted customer requests
 - Send custom notifications to users
 - Receive notification when a new gas request is submitted
@@ -31,43 +31,55 @@ The app allows the manager or employee to receive gas refill requests from users
 
 ## Screenshots
 
-<p align="center">
-  <img src="screenshots/splash_manager.jpg" alt="Splash Screen" width="220"/>
-  <img src="screenshots/login_manager.jpg" alt="Login Screen" width="220"/>
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="screenshots/splash_manager.jpg" alt="Splash Screen" width="220"/>
+    </td>
+    <td align="center">
+      <img src="screenshots/login_manager.jpg" alt="Login Screen" width="220"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Splash Screen</b></td>
+    <td align="center"><b>Login Screen</b></td>
+  </tr>
 
-<p align="center">
-  <b>Splash Screen</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <b>Login Screen</b>
-</p>
+  <tr>
+    <td align="center">
+      <img src="screenshots/map_requests.jpg" alt="Requests Map Screen" width="220"/>
+    </td>
+    <td align="center">
+      <img src="screenshots/request_details.jpg" alt="Request Details Screen" width="220"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Requests Map</b></td>
+    <td align="center"><b>Request Details</b></td>
+  </tr>
 
-<p align="center">
-  <img src="screenshots/map_requests.jpg" alt="Requests Map Screen" width="220"/>
-  <img src="screenshots/request_details.jpg" alt="Request Details Screen" width="220"/>
-</p>
+  <tr>
+    <td align="center">
+      <img src="screenshots/all_requests.jpg" alt="All Requests Screen" width="220"/>
+    </td>
+    <td align="center">
+      <img src="screenshots/send_notification.jpg" alt="Send Notification Screen" width="220"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>All Requests</b></td>
+    <td align="center"><b>Send Notification</b></td>
+  </tr>
 
-<p align="center">
-  <b>Requests Map</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <b>Request Details</b>
-</p>
-
-<p align="center">
-  <img src="screenshots/all_requests.jpg" alt="All Requests Screen" width="220"/>
-  <img src="screenshots/send_notification.jpg" alt="Send Notification Screen" width="220"/>
-</p>
-
-<p align="center">
-  <b>All Requests</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <b>Send Notification</b>
-</p>
-
-<p align="center">
-  <img src="screenshots/notification.jpg" alt="Notification Screen" width="220"/>
-</p>
-
-<p align="center">
-  <b>Notification</b>
-</p>
+  <tr>
+    <td align="center">
+      <img src="screenshots/notification.jpg" alt="Notification Screen" width="220"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Notification</b></td>
+  </tr>
+</table>
 
 ---
 
@@ -89,21 +101,23 @@ The app allows the manager or employee to receive gas refill requests from users
 
 ## App Flow
 
-Splash Screen  
-↓  
-Employee Login  
-↓  
-Phone Verification  
-↓  
-Requests Map  
-↓  
-Select Customer Request  
-↓  
-Request Details  
-↓  
-Update Status / Contact Customer  
-↓  
+```text
+Splash Screen
+      ↓
+Employee Login
+      ↓
+Phone Verification
+      ↓
+Requests Map
+      ↓
+Select Customer Request
+      ↓
+Request Details
+      ↓
+Update Status / Contact Customer
+      ↓
 All Requests / Send Notification
+```
 
 ---
 
