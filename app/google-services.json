@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "659784235815",
+    "firebase_url": "https://gas-app-63da0-default-rtdb.firebaseio.com",
+    "project_id": "gas-app-63da0",
+    "storage_bucket": "gas-app-63da0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659784235815:android:22d26f7ffae46a6786c702",
+        "android_client_info": {
+          "package_name": "com.ibm.gasapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "659784235815-lvmbaugtr4ht8eqhherhs1re58psgsii.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDPIo34VZT3qmjDzz0sbaczAKTLQVpK5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "659784235815-lvmbaugtr4ht8eqhherhs1re58psgsii.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659784235815:android:5544dfcdd6c45a0c86c702",
+        "android_client_info": {
+          "package_name": "com.ibm.gasmanagerapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "659784235815-f6d56krakn2hhn2nahe7s4ki1l0540rr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ibm.gasmanagerapp",
+            "certificate_hash": "d43946f64b2da64eb70af7244678602a8ddea880"
+          }
+        },
+        {
+          "client_id": "659784235815-lvmbaugtr4ht8eqhherhs1re58psgsii.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDPIo34VZT3qmjDzz0sbaczAKTLQVpK5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "659784235815-lvmbaugtr4ht8eqhherhs1re58psgsii.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
