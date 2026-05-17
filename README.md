@@ -1,29 +1,27 @@
 # Gas Delivery Manager
 
-**Gas Delivery Manager** is an Android application designed for gas delivery employees and distributors.
+**Gas Delivery Manager** is an Android application that allows gas delivery distributors or employees to receive customer gas requests, view customer locations on Google Maps, manage order status, contact customers, and send notifications.
 
 This repository represents the **Manager / Employee side** of the Gas Delivery system.
 
-The app allows the manager or employee to receive gas refill requests from users, view customer locations on Google Maps, manage submitted requests, contact customers directly, update order status, and send notifications to users.
+The project was built as part of a graduation project to simplify the gas delivery process, improve communication between customers and distributors, and organize delivery requests using Firebase, Google Maps, and push notifications.
 
 ---
 
 ## Features
 
 - Splash screen
-- Employee login using phone number
+- Employee login
 - Phone number verification
-- View customer gas requests on Google Maps
-- Display multiple customer locations using gas markers
+- View customer requests on Google Maps
+- Display customer locations using gas markers
 - View selected customer request details
 - Show customer name, phone number, gender, date, and time
 - Contact customers directly through WhatsApp
-- Update order status:
-  - Pending
-  - Delivered
+- Update order status
 - View all submitted customer requests
 - Send custom notifications to users
-- Receive notification when a new gas request is submitted
+- Receive new request notifications
 - Arabic user interface
 - Google Maps integration
 
@@ -39,26 +37,20 @@ The app allows the manager or employee to receive gas refill requests from users
     <td align="center">
       <img src="screenshots/login_manager.jpg" alt="Login Screen" width="220"/>
     </td>
+    <td align="center">
+      <img src="screenshots/map_requests.jpg" alt="Requests Map Screen" width="220"/>
+    </td>
   </tr>
   <tr>
     <td align="center"><b>Splash Screen</b></td>
     <td align="center"><b>Login Screen</b></td>
+    <td align="center"><b>Requests Map</b></td>
   </tr>
 
   <tr>
-    <td align="center">
-      <img src="screenshots/map_requests.jpg" alt="Requests Map Screen" width="220"/>
-    </td>
     <td align="center">
       <img src="screenshots/request_details.jpg" alt="Request Details Screen" width="220"/>
     </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Requests Map</b></td>
-    <td align="center"><b>Request Details</b></td>
-  </tr>
-
-  <tr>
     <td align="center">
       <img src="screenshots/all_requests.jpg" alt="All Requests Screen" width="220"/>
     </td>
@@ -67,6 +59,7 @@ The app allows the manager or employee to receive gas refill requests from users
     </td>
   </tr>
   <tr>
+    <td align="center"><b>Request Details</b></td>
     <td align="center"><b>All Requests</b></td>
     <td align="center"><b>Send Notification</b></td>
   </tr>
@@ -114,7 +107,7 @@ Select Customer Request
       ↓
 Request Details
       ↓
-Update Status / Contact Customer
+Update Order Status / Contact Customer
       ↓
 All Requests / Send Notification
 ```
@@ -124,72 +117,18 @@ All Requests / Send Notification
 ## How It Works
 
 1. The employee opens the application.
-2. The splash screen appears before moving to the login screen.
+2. The splash screen appears for a few seconds.
 3. The employee logs in using a phone number.
-4. The phone number is verified using Firebase Authentication.
-5. The app displays customer gas requests on Google Maps.
-6. Each customer request appears as a gas marker on the map.
-7. When the employee selects a request, the app shows the customer details.
-8. The employee can contact the customer directly through WhatsApp.
-9. The employee can update the request status.
-10. The employee can view all submitted customer requests.
-11. The employee can send custom notifications to users.
-12. Users receive notifications through Firebase Cloud Messaging.
-
----
-
-## Main Screens
-
-### Splash Screen
-
-Displays the **Gas Delivery Manager** logo when the application starts.
-
-### Login Screen
-
-Allows the employee or manager to log in using a phone number.
-
-### Requests Map Screen
-
-Displays all customer gas requests on Google Maps.
-
-Each request is represented by a gas marker, making it easier for the employee to identify customer locations.
-
-### Request Details Screen
-
-Shows full information about the selected customer request, including:
-
-- Customer name
-- Phone number
-- Gender
-- Date
-- Time
-- Request status
-- Customer location on the map
-
-The employee can also contact the customer directly through WhatsApp.
-
-### All Requests Screen
-
-Displays all submitted customer requests in a list or grid format.
-
-Each request includes:
-
-- Phone number
-- Date
-- Time
-
-### Send Notification Screen
-
-Allows the manager or employee to send a custom notification to users.
-
-The employee can enter:
-
-- Notification title
-- Notification message
-
-### Notification Screen
-
-Shows the notification received by the user after it is sent from the manager app.
+4. The employee verifies the phone number using a verification code.
+5. The app displays Google Maps.
+6. Customer gas requests appear on the map as gas markers.
+7. The employee selects a customer request from the map.
+8. The app displays full customer request details.
+9. The employee can contact the customer through WhatsApp.
+10. The employee can update the request status.
+11. The employee can view all submitted customer requests.
+12. The employee can send notifications to users.
+13. Users receive notifications through Firebase Cloud Messaging.
 
 ---
 
@@ -200,69 +139,70 @@ Shows the notification received by the user after it is sent from the manager ap
 Responsible for:
 
 - Logging in employees
-- Verifying phone numbers
-- Managing the employee session
+- Verifying employee phone number
+- Managing employee session
 
-### Map Management
+### Requests Map
 
 Responsible for:
 
 - Displaying Google Maps
 - Showing customer request locations
-- Adding gas markers on the map
-- Handling marker selection
-- Opening request details
-
-### Requests Management
-
-Responsible for:
-
-- Loading all customer requests
-- Displaying request date and time
-- Showing request status
-- Updating request status when needed
+- Displaying gas markers on the map
+- Allowing the employee to select a customer request
+- Opening the selected request details
 
 ### Request Details
 
 Responsible for:
 
 - Displaying selected customer information
-- Showing customer location
-- Showing order status
-- Allowing direct contact with the customer
+- Showing customer phone number and gender
+- Showing request date and time
+- Showing customer location on the map
+- Allowing the employee to contact the customer
+- Allowing the employee to update request status
+
+### All Requests
+
+Responsible for:
+
+- Displaying all customer requests
+- Showing request date and time
+- Showing customer phone number
+- Organizing requests in a list or grid format
 
 ### Notifications
 
 Responsible for:
 
-- Sending notifications to users
+- Sending custom notifications to users
 - Receiving Firebase Cloud Messaging notifications
-- Building notification request data
-- Sending notification requests using Retrofit and FCM
+- Showing notification updates to users
+- Sending notification requests using Retrofit
 
 ---
 
-## Firebase Usage
+## Firebase Structure
 
-Firebase is used as the main backend service for the application.
+The application uses Firebase as the backend service.
 
-### Firebase Authentication
+Main Firebase services used:
 
-Used for employee phone number login and verification.
+```text
+Firebase Authentication
+Firebase Realtime Database
+Firebase Cloud Messaging
+```
 
-### Firebase Realtime Database
+Firebase is used to store:
 
-Used to store and retrieve:
-
-- Customer requests
-- User information
+- Employee accounts
+- Customer information
+- Delivery requests
 - Request status
 - Location data
-- Manager information
-
-### Firebase Cloud Messaging
-
-Used to send notifications from the manager app to users.
+- Notification data
 
 ---
 
@@ -272,7 +212,7 @@ Google Maps is used to:
 
 - Display customer locations
 - Show gas request markers
-- Help the employee view nearby customer requests
+- Help distributors find customer locations
 - Display the selected customer location inside the request details screen
 
 ---
@@ -281,7 +221,7 @@ Google Maps is used to:
 
 Retrofit is used to send notification requests to Firebase Cloud Messaging.
 
-The app prepares the notification data and sends it through an API request to notify users about offers, updates, or order-related messages.
+The app prepares the notification title and message, then sends the request to notify users about offers, updates, or order-related messages.
 
 ---
 
@@ -289,11 +229,11 @@ The app prepares the notification data and sends it through an API request to no
 
 This project was developed to:
 
-- Make gas delivery management easier
-- Help distributors receive customer requests faster
+- Make gas delivery management easier for distributors
+- Help employees receive customer requests faster
 - Display customer locations clearly on the map
 - Improve communication between customers and distributors
-- Organize submitted gas requests
+- Organize and track delivery requests
 - Reduce time and effort in the delivery process
 - Improve delivery accuracy and service quality
 
@@ -301,24 +241,15 @@ This project was developed to:
 
 ## Project Purpose
 
-**Gas Delivery Manager** was built as part of the Gas Delivery graduation project.
+Gas Delivery Manager was built as part of a graduation project that turns the traditional gas delivery process into a simple Android-based experience.
 
-The manager app focuses on helping employees and distributors receive, organize, track, and manage customer gas refill requests using Firebase, Google Maps, and notifications.
+The application demonstrates how authentication, maps, customer request management, Firebase database, notifications, and direct communication can be combined to create a practical delivery management app.
 
 ---
 
 ## Development Scope
 
-This repository focuses on the manager-side flow of the system:
-
-- Employee login
-- Phone verification
-- Viewing customer requests on map
-- Viewing request details
-- Contacting customers
-- Updating order status
-- Viewing all requests
-- Sending notifications to users
+This repository focuses on the manager-side flow of the system: employee login, phone verification, viewing customer requests on map, opening request details, contacting customers, updating order status, viewing all requests, and sending notifications.
 
 The complete system also includes a user-side application where customers can create accounts, select their location, send gas refill requests, view their orders, and receive notifications.
 
@@ -326,18 +257,18 @@ The complete system also includes a user-side application where customers can cr
 
 ## Future Improvements
 
-- Add live tracking for distributors
-- Draw route between employee and customer
-- Add in-app chat between customer and distributor
+- Add live distributor tracking
+- Draw route between distributor and customer
+- Add in-app chat
 - Add estimated delivery time
+- Improve UI/UX design
 - Add request filtering by status
 - Add delivery history
 - Add admin dashboard
-- Improve UI/UX design
+- Replace Firebase with a custom Laravel API
+- Add better error handling
 - Add English language support
 - Add dark mode
-- Replace Firebase with a custom Laravel/PHP API
-- Add better error handling
 - Add notification targeting by user or area
 
 ---
@@ -354,14 +285,6 @@ Before running the project, make sure to:
 - Add your own Google Maps API key
 
 Do not upload private API keys or sensitive Firebase configuration publicly.
-
----
-
-## App Type
-
-This application is the **Manager / Employee side** of the Gas Delivery system.
-
-It works together with the user application, where customers submit gas refill requests and the manager app receives and manages those requests.
 
 ---
 
